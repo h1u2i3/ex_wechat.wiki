@@ -20,6 +20,6 @@ Elixir/Phoenix wechat api wraper, ([documentation](http://hexdocs.pm/ex_wechat/)
 
 ## Feature
 
-1. Use ConCache to save temp temporary data，like `access_token`
+1. Use [con_cache](https://github.com/sasa1977/con_cache) to save temp temporary data，like `access_token`
 
 2. All api method is define in `.exs` file
